@@ -875,14 +875,16 @@
           <label style="display:block;font-size:12px;font-weight:800;color:#475569;margin-bottom:5px;">
             Firebase 웹 앱 구성 (`firebaseConfig` 객체 또는 JSON)
           </label>
-          <textarea id="firebaseConfigInput" rows="6" style="width:100%;font-family:monospace;font-size:12px;" placeholder='{
-  "apiKey": "AIzaSy...",
-  "authDomain": "your-project.firebaseapp.com",
-  "projectId": "your-project-id",
-  "storageBucket": "your-project.firebasestorage.app",
-  "messagingSenderId": "123456789",
-  "appId": "1:123456789:web:abcdef"
-}'></textarea>
+                    <textarea id="firebaseConfigInput" rows="6" style="width:100%;font-family:monospace;font-size:12px;">{
+  "apiKey": "AIzaSyAW1EYqge8FUc8E0tt6bCpAT-8uAPAjDwU",
+  "authDomain": "last-27652.firebaseapp.com",
+  "projectId": "last-27652",
+  "storageBucket": "last-27652.firebasestorage.app",
+  "messagingSenderId": "540678455734",
+  "appId": "1:540678455734:web:43fd559a7d825760bcc117",
+  "measurementId": "G-V3TBBPHYLT"
+}</textarea>
+
           <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;flex-wrap:wrap;gap:8px;">
             <span style="font-size:11.5px;color:#64748b;">Firestore 경로: <code>users/{uid}/cbt_master/state</code></span>
             <button type="button" class="btn btn-sm btn-primary" onclick="saveAndInitFirebaseConfig()">💾 Firebase 설정 저장 및 연결</button>
